@@ -54,6 +54,9 @@ python3 -m unittest discover -s tests -v
 ## Password
 
 ```sh
-- `Admin` - adminjago (email: admin@gmail.com); password: admin@1233
-- `Testuser` - testuser (email: testuser@example.com); password: urpnInk67jRZu4pI3OVm
+Admin - adminjago (email: admin@gmail.com); password: admin@1233
+```
+
+```sh
+Testuser - testuser (email: testuser@example.com); password: urpnInk67jRZu4pI3OVm
 ```
