@@ -12,14 +12,16 @@ Final Year Project developed by @syahmisuhkrey and @naufalmuhadely.
 
 ## Run locally
 
-Install Python dependencies and start the API from the project root:
+Start the app from the project root (the `LitLens` folder) with the backend server:
 
 ```sh
 python3 -m pip install -r requirements.txt
-python3 -m uvicorn backend.app.main:app --host 127.0.0.1 --port 5500 --reload
+python3 -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-The app is available at <http://127.0.0.1:5500>. Register with a name, username and
+Then open <http://127.0.0.1:8000>. Do not open the project folder with VS Code Live Server
+or `python -m http.server`: those serve files only and may show a directory listing instead
+of running the app's API. Register with a name, username and
 email; you can sign in using either username or email. It uses SQLite by default. To enable
 real image recognition, set `GEMINI_API_KEY` or `ANTHROPIC_API_KEY` in a `.env` file;
 without a provider key, demo scans are enabled by default.
